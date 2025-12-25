@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kübikmetre - Veri Silme</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #556B2F 0%, #4E3B31 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .content {
+            padding: 40px 30px;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+        }
+        
+        .section h2 {
+            color: #e74c3c;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+        
+        .section h3 {
+            color: #333;
+            font-size: 1.3em;
+            margin: 25px 0 15px 0;
+        }
+        
+        .section p {
+            margin-bottom: 15px;
+            color: #666;
+            line-height: 1.8;
+        }
+        
+        .section ul {
+            margin-left: 30px;
+            margin-bottom: 15px;
+            color: #666;
+        }
+        
+        .section li {
+            margin-bottom: 10px;
+            line-height: 1.8;
+        }
+        
+        .warning-box {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .warning-box h3 {
+            color: #856404;
+            margin-top: 0;
+        }
+        
+        .warning-box p {
+            color: #856404;
+            margin-bottom: 10px;
+        }
+        
+        .danger-box {
+            background: #f8d7da;
+            border-left: 4px solid #dc3545;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .danger-box h3 {
+            color: #721c24;
+            margin-top: 0;
+        }
+        
+        .danger-box p {
+            color: #721c24;
+            margin-bottom: 10px;
+        }
+        
+        .info-box {
+            background: #e7f3ff;
+            border-left: 4px solid #556B2F;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .info-box h3 {
+            color: #004085;
+            margin-top: 0;
+        }
+        
+        .info-box p {
+            color: #004085;
+            margin-bottom: 15px;
+        }
+        
+        .info-box a {
+            color: #556B2F;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1em;
+        }
+        
+        .info-box a:hover {
+            text-decoration: underline;
+        }
+        
+        .button {
+            display: inline-block;
+            background: #e74c3c;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s;
+            margin-top: 10px;
+        }
+        
+        .button:hover {
+            background: #c0392b;
+        }
+        
+        .back-link {
+            display: inline-block;
+            color: #556B2F;
+            text-decoration: none;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        
+        .back-link:hover {
+            text-decoration: underline;
+        }
+        
+        .footer {
+            background: #f8f9fa;
+            padding: 30px;
+            text-align: center;
+            color: #666;
+            border-top: 1px solid #e0e0e0;
+        }
+        
+        .steps {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .steps ol {
+            margin-left: 20px;
+        }
+        
+        .steps li {
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+        
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .content {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🗑️ Veri Silme</h1>
+            <p>Kübikmetre</p>
+        </div>
+        
+        <div class="content">
+            <a href="index.html" class="back-link">← Destek Sayfasına Dön</a>
+            
+            <div class="section">
+                <h2>Verilerinizi Silmek İstiyorsunuz?</h2>
+                
+                <div class="info-box">
+                    <h3>ℹ️ Önemli Bilgi</h3>
+                    <p>Kübikmetre uygulaması internet bağlantısı gerektirmez ve verileriniz hiçbir sunucuya gönderilmez. Tüm veriler sadece cihazınızda saklanır.</p>
+                </div>
+                
+                <div class="danger-box">
+                    <h3>⚠️ Önemli Uyarı</h3>
+                    <p>Verilerinizi silmek istediğinizde aşağıdaki tüm verileriniz kalıcı olarak silinecektir:</p>
+                    <ul>
+                        <li>Tüm hesaplama kayıtlarınız</li>
+                        <li>Toplu hesap listeleriniz</li>
+                        <li>Çap, boy, adet bilgileri</li>
+                        <li>Ağaç türü ve kalite bilgileri</li>
+                        <li>Hesaplanan hacim değerleri</li>
+                        <li>Uygulama ayarları</li>
+                    </ul>
+                    <p><strong>Bu işlem geri alınamaz!</strong></p>
+                </div>
+                
+                <div class="section">
+                    <h3>Veri Silme Yöntemleri</h3>
+                    
+                    <div class="steps">
+                        <h3>Yöntem 1: Uygulama İçinden Silme (Önerilen)</h3>
+                        <ol>
+                            <li><strong>Toplu Hesap Sayfası:</strong> "Ebat Listesini Temizle" butonuna tıklayarak tüm kayıtları silebilirsiniz</li>
+                            <li><strong>Tek Hesap Sayfası:</strong> Tüm input alanlarını temizleyerek verileri silebilirsiniz</li>
+                            <li><strong>Uygulama Ayarları:</strong> Cihazınızın ayarlarından uygulama verilerini temizleyebilirsiniz</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="steps">
+                        <h3>Yöntem 2: Uygulamayı Silme</h3>
+                        <ol>
+                            <li>Cihazınızın ayarlarına gidin</li>
+                            <li>Uygulamalar bölümünden "Kübikmetre" uygulamasını bulun</li>
+                            <li>"Depolama" veya "Verileri Temizle" seçeneğini seçin</li>
+                            <li>Uygulamayı silerek tüm verileri kaldırabilirsiniz</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="info-box">
+                        <h3>Yöntem 3: E-posta ile Talep</h3>
+                        <p>Eğer uygulama içinden verilerinizi silemiyorsanız veya ek yardım gerekiyorsa, aşağıdaki e-posta adresine veri silme talebinizi gönderebilirsiniz:</p>
+                        <p><strong>E-posta:</strong> <a href="mailto:zerrebt@gmail.com?subject=Veri Silme Talebi&body=Merhaba,%0D%0A%0D%0AUygulama içindeki tüm verilerimin silinmesini talep ediyorum.%0D%0A%0D%0ACihaz Bilgileri:%0D%0A- Cihaz Modeli: [Lütfen cihaz modelinizi yazın]%0D%0A- İşletim Sistemi: [Android/iOS]%0D%0A%0D%0ATeşekkürler">zerrebt@gmail.com</a></p>
+                        <p>E-posta gönderirken lütfen şunları belirtin:</p>
+                        <ul>
+                            <li>Cihaz modeli ve işletim sistemi bilgisi</li>
+                            <li>Veri silme talebinizin nedeni (opsiyonel)</li>
+                        </ul>
+                        <p>Talebiniz en geç 7 iş günü içinde işleme alınacaktır.</p>
+                    </div>
+                </div>
+                
+                <div class="warning-box">
+                    <h3>📋 GDPR ve KVKK Haklarınız</h3>
+                    <p>KVKK (Kişisel Verilerin Korunması Kanunu) ve GDPR (Genel Veri Koruma Yönetmeliği) kapsamında:</p>
+                    <ul>
+                        <li>Kişisel verilerinizin silinmesini talep etme hakkına sahipsiniz</li>
+                        <li>Talep ettiğiniz takdirde verileriniz 30 gün içinde silinir</li>
+                        <li>Verilerinizin silindiğine dair onay alırsınız</li>
+                        <li>Verilerinize erişim talep etme hakkına sahipsiniz</li>
+                    </ul>
+                </div>
+                
+                <div class="section">
+                    <h3>Veri Silme Sonrası</h3>
+                    <p>Verileriniz silindikten sonra:</p>
+                    <ul>
+                        <li>Tüm verileriniz kalıcı olarak silinir</li>
+                        <li>Uygulamayı tekrar kullanmak isterseniz, yeni veriler girebilirsiniz</li>
+                        <li>Uygulama normal şekilde çalışmaya devam eder</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>Alternatif Seçenekler</h2>
+                <p>Verilerinizi silmeden önce şu seçenekleri değerlendirebilirsiniz:</p>
+                <ul>
+                    <li><strong>Verilerinizi Dışa Aktarma:</strong> PDF veya Excel formatında dışa aktararak yedekleyebilirsiniz</li>
+                    <li><strong>Yedekleme:</strong> Önemli hesaplamalarınızı not alarak saklayabilirsiniz</li>
+                    <li><strong>Geri Bildirim:</strong> Uygulamayı iyileştirmemize yardımcı olmak için geri bildirimde bulunabilirsiniz</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <p><a href="privacy.html" class="button">Gizlilik Politikası</a></p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>&copy; 2025 Kübikmetre. Tüm hakları saklıdır.</p>
+            <p style="margin-top: 10px; font-size: 0.9em;">
+                <a href="index.html" style="color: #556B2F; text-decoration: none;">Destek</a> | 
+                <a href="privacy.html" style="color: #556B2F; text-decoration: none;">Gizlilik Politikası</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
+
